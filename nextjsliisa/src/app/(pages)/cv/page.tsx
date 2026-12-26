@@ -64,6 +64,11 @@ export default function CV() {
           title="Työkokemus"
           sectionItems={[
             {
+              year: "2026",
+              description:
+                "Lavastemaalaus, Aalto yliopisto, Elokuvataiteen laitos ELO, studiotyön kurssi",
+            },
+            {
               year: "2025",
               description:
                 "Sisustussuunnitelma ja seinämaalaus rentoutumistilaan, Kunto Salus, Järvenpää",
