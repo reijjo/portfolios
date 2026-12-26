@@ -24,9 +24,14 @@ export default function CV() {
             },
           ]}
         />
+
         <CvSection
           title="Kurssit"
           sectionItems={[
+            {
+              year: "2026",
+              description: "Rakennusmaalaustyöt, Helsingin Maalariammattikoulu",
+            },
             { year: "2025", description: "Koristemaalaus, Keuda Järvenpää" },
             {
               year: "2025",
@@ -54,6 +59,7 @@ export default function CV() {
             },
           ]}
         />
+
         <CvSection
           title="Työkokemus"
           sectionItems={[
@@ -99,23 +105,25 @@ export default function CV() {
           ]}
         />
 
-        <CvSection
+        {/* <CvSection
           title="Tulevat näyttelyt"
           sectionItems={[
             { year: "2026 Syyskuu", description: "Delgalleria, Helsinki" },
-            {
-              year: "2026 Marraskuu",
-              description: "Pasilan kirjaston Galleria, Helsinki",
-            },
+
             {
               year: "2026 Joulukuu - Tammikuu 2027",
               description: "Hotel AX, Helsinki",
             },
           ]}
-        />
+        /> */}
+
         <CvSection
           title="Yksityisnäyttelyt"
           sectionItems={[
+            {
+              year: "2026 Marraskuu",
+              description: "Pasilan kirjaston Galleria, Helsinki",
+            },
             {
               year: "2026 Heinäkuu",
               description:
@@ -144,9 +152,16 @@ export default function CV() {
             },
           ]}
         />
+
         <CvSection
           title="Yhteis- ja ryhmänäyttelyt"
           sectionItems={[
+            {
+              year: "2026 Joulukuu - Tammikuu 2027",
+              description: "Hotel AX, Helsinki",
+            },
+            { year: "2026 Syyskuu", description: "Delgalleria, Helsinki" },
+
             {
               year: "2024 Helmikuu",
               description: "Helo, La Fiaba, Kauppakeskus Tawast, Jyväskylä",
@@ -163,6 +178,7 @@ export default function CV() {
             },
           ]}
         />
+
         <CvSection
           title="Teoskuvat julkaisuissa"
           sectionItems={[
@@ -170,13 +186,14 @@ export default function CV() {
             { year: "2023", description: "EP-Kansikuva artistille Namo" },
           ]}
         />
+
         <CvSection
           title="Teokset julkisissa tiloissa"
           sectionItems={[
             {
               year: "2025",
               description:
-                "Rentoutumishuoneen maalauskokonaisuus, Kunto Salus, Järvenpää",
+                "Rentoutumishuoneen maalauskokonaisuus, Kunto Salus Oy, Järvenpää",
             },
             {
               year: "2025",
@@ -185,6 +202,7 @@ export default function CV() {
             },
           ]}
         />
+
         <CvSection
           title="Palkinnot ja kunniamaininnat"
           sectionItems={[
@@ -200,6 +218,7 @@ export default function CV() {
             },
           ]}
         />
+
         <CvSection
           title="Muu taiteellinen toiminta"
           sectionItems={[

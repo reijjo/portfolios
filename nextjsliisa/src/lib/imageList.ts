@@ -1,12 +1,41 @@
 export const images = [
   {
+    src: "/images/taide/toisetlentaa.webp",
+    alt: "Toiset lentää kauas etelään, toisten siivet jää maahan kii, 2026",
+    title: "Toiset lentää kauas etelään, toisten siivet jää maahan kii, 2026",
+    koko: "60 x 80 cm",
+    tekniikka: "Öljyvärit kankaalle ",
+  },
+  {
+    src: "/images/taide/selviytymistarina.webp",
+    alt: "Selviytymistarina, 2026",
+    title: "Selviytymistarina, 2026",
+    koko: "80 x 60 cm ",
+    tekniikka: "Öljyvärit kankaalle",
+  },
+
+  {
+    src: "/images/taide/leijonapoika.webp",
+    alt: "Leijonapoika, 2026",
+    title: "Leijonapoika, 2026",
+    koko: "40 x 50 cm",
+    tekniikka: "Akryyli kankaalle",
+  },
+
+  {
     src: "/images/taide/kaikki-mita.webp",
     alt: "Kaikki mitä mukanani kannan, 2026",
     title: "Kaikki mitä mukanani kannan, 2026",
     koko: "50 x 70 cm",
     tekniikka: "Akryyli kankaalle",
   },
-
+  {
+    src: "/images/taide/iwashereandthere.webp",
+    alt: "I was here and there, 2026",
+    title: "I was here and there, 2026",
+    koko: "70 x 100 cm",
+    tekniikka: "Öljyvärit kankaalle",
+  },
   {
     src: "/images/taide/Kukkiva-huntu.webp",
     alt: "Kukkiva huntu, 2026",
@@ -21,6 +50,7 @@ export const images = [
     koko: "50 x 61 cm",
     tekniikka: "Akryyli kankaalle",
   },
+
   {
     src: "/images/taide/Voodooviidakkoseremonia.webp",
     alt: "Voodoo viidakkoseremonia, 2025",
@@ -84,6 +114,13 @@ export const images = [
     title: "Kuuma käärö, 2023",
     koko: "50 x 40 cm",
     tekniikka: "Akryyli mdf-levylle",
+  },
+  {
+    src: "/images/taide/leijonatytto.webp",
+    alt: "Leijonatyttö, 2026",
+    title: "Leijonatyttö, 2026",
+    koko: "30 x 40 cm",
+    tekniikka: "Akryyli kankaalle",
   },
   {
     src: "/images/taide/Taivaan-merkit.webp",

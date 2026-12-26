@@ -23,6 +23,9 @@
 
 .desktop-navbar.is-sticky {
   background-color: var(--gray-50);
+  /* background-color: rgb(from var(--gray-50) r g b / 0.5);
+  backdrop-filter: blur(4px); */
+  /* color: RED; */
 }
 
 .nav-wrapper {
